@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AdminWildcard",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": ["*", "iam:PassRole", "iam:AttachRolePolicy", "s3:*"],
+      "Resource": "*"
+    },
+    {
+      "Sid": "NotActionBypass",
+      "Effect": "Allow",
+      "NotAction": "iam:DeleteAccountAlias",
+      "Resource": "*"
+    }
+  ]
+}
